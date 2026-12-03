@@ -8,12 +8,10 @@ O robô é capaz de: seguir linha com 5 sensores IR, detectar e contornar obstá
 
 ## 👥 Equipe
 
-| Integrante | Apelido no grupo |
-|---|---|
-| **Josué** | — |
-| **Yuri** | Capuccino |
-| **Suelen** | POH |
-| **Caio** | — |
+- **Josué**
+- **Yuri**
+- **Suelen**
+- **Caio**
 
 ---
 

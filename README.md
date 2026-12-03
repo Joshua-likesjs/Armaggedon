@@ -23,15 +23,15 @@ O robô é capaz de: seguir linha com 5 sensores IR, detectar e contornar obstá
 - **Junho/2026** — Primeiro robô montado e rodando na pista. Decisão de trocar as pilhas **18650** (uma queimou e outra parou de funcionar) por uma bateria **LiPo 7,4V**.
 - **Julho/2026** — Remontagem da fiação seguindo o mapeamento de pinos definitivo do código; fixação do sensor ultrassônico no centro do robô. **27/07** — chegada da bateria LiPo 7,4V.
 - **Agosto/2026** — Sintonia fina: robô testado por ~13 horas seguidas com a LiPo sem sinal de falha; implementação e ajuste de sensor de cor e desvio de obstáculo.
-- **28/08/2026** — **Competição regional da OBR 2026 (SESI)**. A equipe competiu com tudo pronto, mas os nervos cobraram o preço e o ouro não veio. Como resumiu o Caio: *"tínhamos todo o potencial para o ouro"* — o legado do Armaggedon ficou registrado para as próximas gerações.
+- **28/08/2026** — **Competição regional da OBR 2026 (SESI)**. A equipe competiu com tudo pronto, mas o planejamento precário (pistas atrasadas, irregulares e sobre o sol do meio dia em Manaus) do evento cobrou o preço e o ouro não veio. Como resumiu o Caio: *"tínhamos todo o potencial para o ouro"* — o legado do Armaggedon ficou registrado para as próximas gerações.
 
 ---
 
 ## 🔋 Alimentação
 
 - **Bateria LiPo 7,4V** alimentando os motores via pontes H.
-- Escolhida após as pilhas **18650** da fase inicial apresentarem falhas (uma queimou, outra morreu). A LiPo se mostrou mais forte, mais resistente, mais segura, mais leve e menor.
-- Durante os testes de rotina, sustentou ~13 horas de uso contínuo **sem recarga e sem sinal de falha**.
+- Escolhida após as pilhas **18650** da fase inicial apresentarem falhas (uma queimou, outra morreu). A LiPo se mostrou mais forte, mais resistente, mais segura, mais leve e de menor manutenção.
+- Durante os testes de rotina, sustentou 13 horas+ de uso contínuo **sem recarga e sem sinal de falha**.
 
 ---
 
@@ -42,7 +42,7 @@ O robô é capaz de: seguir linha com 5 sensores IR, detectar e contornar obstá
 | **Arduino Mega 2560** | Microcontrolador principal |
 | **Ponte H TB6612FNG × 2** (esquerda e direita) | Controle de 4 motores DC com PWM |
 | **4 motores DC** (2 por lado) | Tração e manobras |
-| **Par de rodas omnidirecionais** | Manobras laterais |
+| **2 Pares de rodas omnidirecionais** | Manobras laterais |
 | **5 sensores IR reflexivos** (A1–A5) | Seguimento de linha (2 externos, 2 médios, 1 central) |
 | **2 sensores de cor TCS34725** (Adafruit) | Detecção de verde e vermelho nas laterais da pista |
 | **MPU6050** (acelerômetro + giroscópio) | Detecção de rampa (subida/descida) via ângulo de pitch |

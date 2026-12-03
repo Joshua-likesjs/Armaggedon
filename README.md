@@ -19,7 +19,7 @@ O robô é capaz de: seguir linha com 5 sensores IR, detectar e contornar obstá
 
 - **25/02/2026** — Criação do grupo do WhatsApp para o projeto de robótica da escola. Começou como "PMCC", depois virou **Armageddom Creater Club**.
 - **Março/2026** — Início da montagem: primeiro chassi (emprestado), organização dos materiais e primeiras compras divididas entre a equipe (jumpers, parafusos etc.).
-- **Maio/2026** — Inventário da equipe: 4 motores, 4 pontes H, módulo de 5 sensores IR, multiplexador, 4 sensores de cor, Arduino Due (emprestado) e chassi. Migração planejada para o **Arduino Mega 2560**. Aquisição do par de rodas omnidirecionais.
+- **Maio/2026** — Inventário da equipe: 4 motores, 4 pontes H, módulo de 5 sensores IR, multiplexador, 4 sensores de cor, Arduino uno e chassi. Migração planejada para o **Arduino Mega 2560**. Aquisição do par de rodas omnidirecionais.
 - **Junho/2026** — Primeiro robô montado e rodando na pista. Decisão de trocar as pilhas **18650** (uma queimou e outra parou de funcionar) por uma bateria **LiPo 7,4V**.
 - **Julho/2026** — Remontagem da fiação seguindo o mapeamento de pinos definitivo do código; fixação do sensor ultrassônico no centro do robô. **27/07** — chegada da bateria LiPo 7,4V.
 - **Agosto/2026** — Sintonia fina: robô testado por ~13 horas seguidas com a LiPo sem sinal de falha; implementação e ajuste de sensor de cor e desvio de obstáculo.
